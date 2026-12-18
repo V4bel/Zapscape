@@ -42,6 +42,8 @@ Zapscape is a use-after-free vulnerability in the **shadow MMU** emulation of KV
 
 For the detailed technical information, [see here](assets/write-up.md).
 
+An independent overview of the three-bug KVM Escape Trilogy: [Three 2026 KVM escapes lived in KVM's in-kernel emulation, not QEMU](https://ahmedmemon.io/posts/kvm-escape-trilogy-shadow-mmu/).
+
 > [!NOTE]
 > After reporting this vulnerability to linux-distros@vs.openwall.org, the agreed embargo has ended, so the exploit is posted to oss-security and this Zapscape document is published. For the disclosure timeline, see the technical detail document.
 
